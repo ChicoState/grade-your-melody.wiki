@@ -6,9 +6,9 @@
 
 ## UX Team Members
 
-* **[!!!Person A name!!!](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
-* **[Andrew Ruvinsky](https://github.com/ChicoState/ux-andrewruvinsky)** - !!!List of Andrew's primary contributions!!!
+* **[Andrew Ruvinsky](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
 
 # User-Centered Design Artifacts
