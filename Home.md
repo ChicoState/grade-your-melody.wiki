@@ -1,12 +1,10 @@
-!!! NOTE: Delete all parts of this file surrounded by three exclamation marks (including the exclamation marks themselves) and replace them with the appropriate content -- they are only instructions and shouldn't be in your report!!!
+# Grade Your Melody
 
-# !!!Project Name!!!
-
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Grade Your Melody is a music educational website that allows users of all ages to participate in music education by having the user interact with music notation graphics and practice writing their melody composition while receiving helpful feedback to improve their music knowledge and skills.
 
 ## UX Team Members
 
-* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches
+* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation.
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[Andrew Ruvinsky](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
@@ -21,8 +19,17 @@
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
 **Executive Summary**
+- Competitive Analysis focused on traditional music education methods
+  - **Useful feedback is critical**
+  - Lessons should be engaging and interesting
+  - Very diverse demographics
+- Heuristic Evaluation identified room for improvement over traditional methods
+  - Traditional music education **relies on knowledge of music theory**
+  - Mistakes are easy to make and difficult to recognize
+- Personas and scenarios created to address **wide range of age and experience**
+- Our sketches focus on an efficient design that densely packs useful information and tools
 
-!!!Put phase I Executive Summary here!!!
+
 
 [Full phase I report](phaseI/)
 
