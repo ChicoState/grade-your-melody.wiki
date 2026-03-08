@@ -1,0 +1,3 @@
+# Phase I: Analyzing Users, Competitors, and Initial Designs
+## Introduction
+Grade Your Melody is a music education website that seeks to simplify music education and assist musicians of all ages and experience levels. It allows users to practice writing music using music notation graphics while receiving helpful feedback. Grade Your Melody places emphasis on user feedback and highlighting mistakes allowing musicians to quickly catch common issues in their music. The focus of Phase 1 has been analysis of competitors, heuristic evaluations, and creating sketches of the UI.
