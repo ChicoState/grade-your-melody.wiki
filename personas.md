@@ -1,7 +1,5 @@
 # Personas
 
-![](!!!image_filename.png!!!)
-
 ## John
 * 22 year old beginner musician
 * A music student who is just starting out and has very little to no experience with sheet music or music theory. Has trouble discerning a good melody from a bad one.
@@ -21,9 +19,10 @@
 * Has limited time to use the app with music class work
 
 
-![](!!!image_filename.png!!!)
 
 ## Emily
+<img src="https://github.com/user-attachments/assets/71adb1b5-257f-4cb0-9911-984dd4fb11fb" width=25% />
+
 * 30 year old elementary school music teacher.
 * A college trained music teacher. Millennial with decent competency with most modern technology, but not super tech savvy.
 ### Goals: 
