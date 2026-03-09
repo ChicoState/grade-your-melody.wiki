@@ -70,4 +70,32 @@
 
 # Scenarios
 
-!!!Scenario!!!
+## Scenario 1)
+* Persona: John
+* Situation: John just learned a new concept about counterpoint melodies and wants to practice what he learned to see if he retained it.
+* Goal: Test his understanding of a melodic music theory concept and get immediate feedback on how he retains what he learned.
+* Motivation: John feels like he understands the concept but wants to be sure before the test. His teacher did not assign any homework on the subject and he doesn’t want to be caught unprepared.
+
+## Scenario 2)
+* Persona: John
+* Situation: John is feeling overwhelmed with the prospect of learning music, he logs onto the site to learn some introductory concepts and put them into practice.
+* Goal: Learn some basics and get comfortable working with sheet music without being inundated by complex ideas
+* Motivation: He wants to jump into his educational journey prepared so he can stay on top of his learning. He is worried it will be too overwhelming if he starts without some quality context to work off.
+
+## Scenario 3)
+* Persona: Emily
+* Situation: Emily has been working with a new class of young students who are very new to music. She has taught them the basics, but now she needs them to be able to practice music on their own. She needs a way for the students to receive meaningful feedback, but she is very busy with lots of students and doesn’t have time to work individually with each one. 
+* Goal: Set her students up with a music learning software that is helpful for novices and children so that they can get feedback that is appropriate for their skill level.
+* Motivation: Ensuring that her students get helpful and meaningful feedback without having to spend hours providing feedback personally.
+
+## Scenario 4)
+* Persona: Sebastian
+* Situation: Sebastian is very busy touring with his orchestra but seeks to improve his performance each show. He has a very deep understanding of music theory, but wants to improve his melodies/performance further.
+* Goal: With little time to waste, Sebastian needs an advanced program that can pick up on nuanced details of music and provide quick and concise feedback. This feedback should be in the form of music notation that is quick and legible.
+* Motivation: Sebastian has a deep love and understanding for music and still seeks to improve.
+
+## Scenario 5)
+* Persona: Bill
+* Situation: Bill is a retired man that has a little music experience. Bill lives at home and has free time to work on the old hobbies he gave up.
+* Goal: Now that Bill has the time he wants to learn music theory, composition and songwriting. With the help of the app he hopes to learn enough to write his own melodies and compositions. While he does not expect to become a professional, he is eager to learn.
+* Motivation: Bill's primary motivation is just his interest in music and to have fun learning. Bill does not have a specific goal in mind but he wants to learn as much as possible.
