@@ -5,5 +5,10 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 ## Methods <br>
 **1. User Analysis** <br>
 **Methodology:** Personas, User Stories, and Scenarios <br>
-**Purpose:** The purpose of this method was to define our target audience and build empathy for their specific goals and frustrations. <br>By formalizing user needs, we established a more clear framework to guide feature prioritization and ensure the app's functionality aligns with real-world use cases.
-**Reproduce:**
+**Purpose:** The purpose of this method was to define our target audience and build empathy for their specific goals and frustrations. By formalizing user needs, we established a more clear framework to guide feature prioritization and ensure the app's functionality aligns with real-world use cases. <br>
+**Process:** First, we defined groups of our users and generated user stories about their potential needs "As a __ I want to __ so that I can __". This gave us a general idea of feature targets and goals for an MVP. We also created a set of specific personas for each of our groups, which includes information on their demographic, technical understanding, goals, pain points, and more as they relate to the vision for our app. Lastly, we generated some scenarios using our personas to test them against our idea for an MVP and find flaws in our design. 
+
+**2. Competitive Analysis** <br>
+**Methodology:** Heuristic evaluation of competitors. <br>
+**Purpose:** This method was used to understand the current market landscape for music theory and melody evaluation. This extended beyond software to identify feature gaps where existing solutions fall short, and analyze the strengths and weaknesses of alternative approaches. <br>
+**Process:** <br>
