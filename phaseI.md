@@ -17,7 +17,7 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 
 
 ### **3. Exploratory Design Research** <br>
-**Methodology:** Iterative low-fidelity rapid sketching. <br><br>
+**Methodology:** Iterative low-fidelity sketching. <br><br>
 
 **Purpose:** Before committing resources to high-fidelity digital prototyping, we utilized sketching to rapidly brainstorm and refine potential interface layouts. The purpose of this method was to visually explore how the functional requirements discovered during our user and competitor analyses could be mapped onto a physical screen layout. <br><br>
 
