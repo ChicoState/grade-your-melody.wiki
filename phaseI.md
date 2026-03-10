@@ -3,12 +3,12 @@
 Grade Your Melody is a music education website that seeks to simplify music education and assist musicians of all ages and experience levels. It allows users to practice writing music using music notation graphics while receiving helpful feedback. Grade Your Melody places emphasis on user feedback and highlighting mistakes allowing musicians to quickly catch common issues in their music. The focus of Phase 1 has been analysis of competitors, heuristic evaluations, and creating sketches of the UI.
 
 ## Methods <br>
-**1. User Analysis** <br><br>
+###**1. User Analysis** <br><br>
 **Methodology:** Personas, User Stories, and Scenarios <br><br>
 **Purpose:** The purpose of this method was to define our target audience and build empathy for their specific goals and frustrations. By formalizing user needs, we established a more clear framework to guide feature prioritization and ensure the app's functionality aligns with real-world use cases. <br><br>
 **Process:** First, we defined groups of our users and generated user stories about their potential needs "As a __ I want to __ so that I can __". This gave us a general idea of feature targets and goals for an MVP. We also created a set of specific personas for each of our groups, which includes information on their demographic, technical understanding, goals, pain points, and more as they relate to the vision for our app. Lastly, we generated some scenarios using our personas to test them against our idea for an MVP and find flaws in our design. <br><br><br>
 
-**2. Competitive Analysis** <br><br>
+###**2. Competitive Analysis** <br><br>
 **Methodology:** Heuristic evaluation of competitors. <br><br>
 
 **Purpose:** This method was used to understand the current market landscape for music theory and melody evaluation. This extended beyond software to identify feature gaps where existing solutions fall short, and analyze the strengths and weaknesses of alternative approaches. <br><br>
@@ -16,8 +16,7 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 **Process:** We scoured the internet and used personal experience to generate a list of potential competitors. From here we determined a specific set of heuristics to gauge our competitors against. For this we selected Nielsen's 10 Usability Heuristics for User Interface Design. Once this was agreed upon we split up our UX team to perform individual heuristic evaluations against a few of those competitors. Lastly, we met with our individual evaluations to cross-reference which heuristics were standard across the industry and where "Grade Your Melody" could offer a superior user experience. <br><br>
 
 
-**3. Exploratory Design Research** <br><br>
-
+###**3. Exploratory Design Research** <br><br>
 **Methodology:** Iterative low-fidelity rapid sketching. <br><br>
 
 **Purpose:** Before committing resources to high-fidelity digital prototyping, we utilized sketching to rapidly brainstorm and refine potential interface layouts. The purpose of this method was to visually explore how the functional requirements discovered during our user and competitor analyses could be mapped onto a physical screen layout. <br><br>
