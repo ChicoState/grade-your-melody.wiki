@@ -11,4 +11,4 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 **2. Competitive Analysis** <br><br>
 **Methodology:** Heuristic evaluation of competitors. <br><br>
 **Purpose:** This method was used to understand the current market landscape for music theory and melody evaluation. This extended beyond software to identify feature gaps where existing solutions fall short, and analyze the strengths and weaknesses of alternative approaches. <br><br>
-**Process:** <br><br>
+**Process:** We scoured the internet and used personal experience to generate a list of potential competitors. From here we determined a specific set of heuristics to gauge our competitors against, we used Nielsen's 10 Usability Heuristics for User Interface Design. Once this was agreed upon we split up within our UX team to perform heuristic evaluation against a few of these competitors. Lastly, we met with our individual evaluations to cross-reference which heuristics were standard across the industry and where "Grade Your Melody" could offer a superior user experience. <br><br>
