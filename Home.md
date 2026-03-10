@@ -5,7 +5,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 ## UX Team Members
 
 * **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation.
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Alexander Leonard](https://github.com/ChicoState/ux-big-al188)** - Created sketches, performed competitive analysis, and heuristic evaluation.
 * **[Andrew Ruvinsky](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
 
