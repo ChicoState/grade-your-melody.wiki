@@ -8,6 +8,9 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 **Purpose:** The purpose of this method was to define our target audience and build empathy for their specific goals and frustrations. By formalizing user needs, we established a more clear framework to guide feature prioritization and ensure the app's functionality aligns with real-world use cases. <br><br>
 **Process:** First, we defined groups of our users and generated user stories about their potential needs "As a __ I want to __ so that I can __". This gave us a general idea of feature targets and goals for an MVP. We also created a set of specific personas for each of our groups, which includes information on their demographic, technical understanding, goals, pain points, and more as they relate to the vision for our app. Lastly, we generated some scenarios using our personas to test them against our idea for an MVP and find flaws in our design. <br><br><br>
 
+## Findings
+For each research method, detail each of the findings to clarify new discoveries of users' needs
+
 ### **2. Competitive Analysis** <br>
 **Methodology:** Heuristic evaluation of competitors. <br><br>
 
