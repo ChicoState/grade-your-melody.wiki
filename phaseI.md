@@ -27,3 +27,13 @@ Our competitive analysis research helped identify the similar products and compe
 
 ### **3. Exploratory Design Research**
 It's important to create a rough design of the software before committing valuable resources to a professional-grade product that's poorly designed.
+
+## Findings
+Through our Phase I research, the UX team has established a clear picture of who Grade Your Melody targets and where it can stand out in comparison to other music education resources. Our user analysis showed that musicians across a wide range of ages and skill levels share a common need for immediate, understandable feedback on their own compositions. The personas and scenarios we developed reinforced that the interface must be approachable for beginners and professionals alike. 
+
+Our competitive analysis found that while several music theory tools exist, many fail in providing quick meaningful targeted feedback on user-composed melodies. Grade Your Melody differentiates itself by focusing on clear error highlighting and suggestions. Competitors tend to be either too vague or technical, while Grade Your Melody aims to be clear and concise. 
+
+The iterative sketching process allowed our team to translate these findings into early interface concepts based on real user needs. We were able to find a layout that is simplistic while keeping functionality. Moving into Phase II, these sketches will server as the foundation for high-fidelity wire frames and prototypes. 
+
+## Caveats
+There are several limitations in our Phase I work. Our findings are based entirely on secondary research, persona modeling and internal evaluation. We have not yet collected data from actual users. As a result, our assumptions on user needs and pain points remain invalidated. Second, the members of our team recognize that our wide target audience may make it difficult to individually address specific needs of every user group.  
