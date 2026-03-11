@@ -20,7 +20,9 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 
 ## Findings
 ### **1. User Analysis**
+By compiling various personas based on our user needs, this provides a solid foundation for initial development and future maintenance of the software.
 
 ### **2. Competitive Analysis**
+Our competitive analysis research helped identify the similar products and competitors in the market. This research will ensure our product brings features to the table that other products don't have, that meet consumers' needs.
 
 ### **3. Exploratory Design Research**
