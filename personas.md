@@ -1,5 +1,7 @@
 # Personas
 ## Persona 1 - John
+<img width="817" height="817" alt="John" src="https://github.com/user-attachments/assets/b764dfd4-36e3-4dde-8c21-886662fd06c6" />
+
 * 22 year old beginner musician
 * A music student who is just starting out and has very little to no experience with sheet music or music theory. Has trouble discerning a good melody from a bad one.
 ### Goals:
@@ -35,9 +37,9 @@
 * Has many students of varying needs in terms of feedback and grading.
 * Lacks intimate knowledge of the operation of every instrument
 
-![](!!!image_filename.png!!!)
-
 ## Persona 3 - Sebastian
+<img width="817" height="817" alt="Sebastian" src="https://github.com/user-attachments/assets/dce55490-3345-4e4e-8ba8-02619ec84f1c" />
+
 * 42 year old professional musician
 * An established musician who performs in a famous orchestra. Mastery of various string instruments. Unskilled with technology.
 ### Goals: 
@@ -50,9 +52,9 @@
 * Very busy and can’t afford to waste time
 * Very unfamiliar with modern technology and struggles to use computers and music software.
 
-![](!!!image_filename.png!!!)
+## Persona 4 - Bil
+<img width="817" height="817" alt="Bill" src="https://github.com/user-attachments/assets/ac23c82d-8121-467b-9ac1-393cde768461" />
 
-## Persona 4 - Bill
 * 73 Year Old Retired Man
 * Bill has very little music experience. While Bill learned some in grade school, he is out of practice and is a beginner in terms of knowledge.
 ### Goals:
