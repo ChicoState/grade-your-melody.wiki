@@ -19,4 +19,8 @@ Grade Your Melody is a music education website that seeks to simplify music educ
 **Process:** We started by isolating the core screens required to fulfill our primary user scenarios, such as the melody input interface and the grading results page. Next, team members participated in timeboxed sketching exercises using pen and paper. These strict time limits forced the rapid generation of diverse layout concepts rather than focusing on aesthetic details. We then presented the sketches to the team for a collaborative critique. Crucially, we approached this process iteratively; based on feedback and our established usability heuristics, we conducted subsequent rounds of sketching to refine and combine the best ideas. This cycle of sketching and critiquing continued until we identified the most successful UI patterns to carry forward into digital wireframing. <br><br>
 
 ## Findings
-For each research method, detail each of the findings to clarify new discoveries of users' needs
+### **1. User Analysis**
+
+### **2. Competitive Analysis**
+
+### **3. Exploratory Design Research**
