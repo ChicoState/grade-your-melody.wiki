@@ -1,5 +1,4 @@
 # Personas
-***
 ## Persona 1 - John
 * 22 year old beginner musician
 * A music student who is just starting out and has very little to no experience with sheet music or music theory. Has trouble discerning a good melody from a bad one.
