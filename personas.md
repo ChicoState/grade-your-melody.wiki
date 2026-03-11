@@ -1,6 +1,6 @@
 # Personas
 ## Persona 1 - John
-<img width="817" height="817" alt="John" src="https://github.com/user-attachments/assets/b764dfd4-36e3-4dde-8c21-886662fd06c6" width=25% />
+<img width="817" height="817" alt="John" src="https://github.com/user-attachments/assets/b764dfd4-36e3-4dde-8c21-886662fd06c6" style="width: 25%; height: auto;" />
 
 * 22 year old beginner musician
 * A music student who is just starting out and has very little to no experience with sheet music or music theory. Has trouble discerning a good melody from a bad one.
