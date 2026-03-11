@@ -22,7 +22,7 @@
 
 
 ## Persona 2 - Emily
-<img src="https://github.com/user-attachments/assets/71adb1b5-257f-4cb0-9911-984dd4fb11fb" width=25% />
+<img width="816" height="816" alt="Emily" src="https://github.com/user-attachments/assets/4151085c-63c8-496a-8f74-41a541302691" />
 
 * 30 year old elementary school music teacher.
 * A college trained music teacher. Millennial with decent competency with most modern technology, but not super tech savvy.
