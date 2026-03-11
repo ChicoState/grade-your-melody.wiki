@@ -26,3 +26,4 @@ By compiling various personas based on our user needs, this provides a solid fou
 Our competitive analysis research helped identify the similar products and competitors in the market. This research will ensure our product brings features to the table that other products don't have, that meet consumers' needs.
 
 ### **3. Exploratory Design Research**
+It's important to create a rough design of the software before committing valuable resources to a professional-grade product that's poorly designed.
