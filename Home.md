@@ -37,7 +37,10 @@ Grade Your Melody is a music educational website that allows users of all ages t
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+- Cognitive Walkthroughs provided key oversights in early designs
+  - Labels necessary to provide insight to users.
+  - Locking too advanced tools is useful
+  - **Users need feedback when they edit in the melody editor**
 
 [Full phase II report](phaseII/)
 
