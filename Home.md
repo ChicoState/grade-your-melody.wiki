@@ -4,7 +4,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 
 ## UX Team Members
 
-* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation.
+* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation. Participated in cognitive walkthroughs and analyzed informal feedback.
 * **[Alexander Leonard](https://github.com/ChicoState/ux-big-al188)** - Created sketches, performed competitive analysis, and heuristic evaluation.
 * **[Andrew Ruvinsky](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[Nicholas Panaccione](https://chicostate.github.io/ux-nickpanaccione)** - Created sketches, performed competitive analysis, and heuristic evaluation.
@@ -13,7 +13,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](#)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
@@ -36,11 +36,18 @@ Grade Your Melody is a music educational website that allows users of all ages t
 # Phase II: Refining interaction and designing wireframes
 
 **Executive Summary**
-
-- Cognitive Walkthroughs provided key oversights in early designs
-  - Labels necessary to provide insight to users.
-  - Locking too advanced tools is useful
+For this phase of development we focused on designing wireframes and informing our designs:
+- Cognitive Walkthroughs provided key oversights in early sketches
+  - Labels necessary to provide insight to users
+  - Locking advanced tools is useful for reducing complexity
   - **Users need feedback when they edit in the melody editor**
+- Informal Feedback after a demonstration informed our designs
+  - Users want **freedom**
+  - Tutorials should be optional
+  - Landing page should **direct users** to different tools
+  - Several insights into note modification
+    - Click a note to modify sharp/flat
+    - Control + Click for mass edits
 
 [Full phase II report](phaseII/)
 
