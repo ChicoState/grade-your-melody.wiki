@@ -16,9 +16,11 @@ Here at the home page users can access all of the main features of Grade Your Me
 <img width="226" height="179" alt="08_uploadphoto" src="https://github.com/user-attachments/assets/52b5e250-2f06-44f7-a39e-b9810bbb8be4" />
 <img width="226" height="179" alt="09_changepwd" src="https://github.com/user-attachments/assets/b9a8e18f-258e-4101-8ce5-ce29c765166c" />
 <img width="226" height="179" alt="10_deleteaccnt" src="https://github.com/user-attachments/assets/4f591da2-e078-4016-bee9-b678ea6877be" />
+
 > The popups above appear over the account settings page.
 
 <img width="182" height="104" alt="11_dropdown" src="https://github.com/user-attachments/assets/7cacc097-0e87-444a-a43e-5a0a26c56173" />
+
 > This dropdown allows the user to navigate between pages.
 
 ## Melody Editor
@@ -26,6 +28,8 @@ The Melody Editor is where the user composes music, and receives their grade. He
 <img width="1083" height="768" alt="12_melodyeditor" src="https://github.com/user-attachments/assets/99c5aa1f-d755-4013-9ee9-f0191deeeb6f" />
 <img width="1083" height="768" alt="13_grade" src="https://github.com/user-attachments/assets/76715da2-4ab0-4fac-8ea3-33266503fa9e" />
 <img width="1083" height="768" alt="14_breakdown" src="https://github.com/user-attachments/assets/05951085-f8ce-4422-b25f-0d98d6c26c71" />
+
+> Here the user receives feedback on their composition. 
 
 ## Lesson View 
 Grade Your Melody focuses on tying lessons to users goals and feedback on compositions. Here users can watch lessons and progress through courses.
