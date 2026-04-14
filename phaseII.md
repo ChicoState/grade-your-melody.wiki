@@ -7,4 +7,6 @@ Our primary research method in this phase was Cognitive Walkthroughs. We posted 
 
 ## Findings
 Our several cognitive walkthroughs revealed the uncertainty users felt walking through the wireframes. More specifically, how to start tasks, what actions to take, and whether they were making progress.
-* Users were unsure how to start tasks or where to click on initial screens
+* Uncertainty around how to start tasks or what to click on initial/home screens
+* Missing core features like note duration selection
+* Limited feedback made it difficult for users to know if they were making progress
