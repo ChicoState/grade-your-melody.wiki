@@ -11,12 +11,15 @@ Here at the home page users can access all of the main features of Grade Your Me
 <img width="1083" height="768" alt="05_openproject" src="https://github.com/user-attachments/assets/cc865abc-ec24-4d05-b2b3-51905a187efa" />
 <img width="1083" height="768" alt="06_openpractice" src="https://github.com/user-attachments/assets/cfc6842b-e1b1-418d-b948-61bcbc251128" />
 <img width="1083" height="768" alt="07_accountsettings" src="https://github.com/user-attachments/assets/d96a7ae5-f532-4f7b-93ea-04deff0695d3" />
-> The popups below appear over the account settings page.
+
+
 <img width="226" height="179" alt="08_uploadphoto" src="https://github.com/user-attachments/assets/52b5e250-2f06-44f7-a39e-b9810bbb8be4" />
 <img width="226" height="179" alt="09_changepwd" src="https://github.com/user-attachments/assets/b9a8e18f-258e-4101-8ce5-ce29c765166c" />
 <img width="226" height="179" alt="10_deleteaccnt" src="https://github.com/user-attachments/assets/4f591da2-e078-4016-bee9-b678ea6877be" />
-> This dropdown allows the user to navigate between pages.
+> The popups above appear over the account settings page.
+
 <img width="182" height="104" alt="11_dropdown" src="https://github.com/user-attachments/assets/7cacc097-0e87-444a-a43e-5a0a26c56173" />
+> This dropdown allows the user to navigate between pages.
 
 ## Melody Editor
 The Melody Editor is where the user composes music, and receives their grade. Here the toolbar at the bottom allows users to edit the staff, with some "locked" tools that become accessible as the user progresses through lessons. 
