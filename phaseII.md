@@ -4,3 +4,7 @@ For this phase our team has been focused on designing wireframes and following u
 
 ## Methods
 Our primary research method in this phase was Cognitive Walkthroughs. We posted our working set of Wireframes along with the scenarios and personas we created in phase 1 to slack. Several UX Student Evaluators volunteered to perform cognitive walkthroughs on one of our personas scenarios. At each step through the wireframes, evaluators asked themselves "Will the user know what to do at this step?" and noted their expectations based on what they observed.  Then evaluators asked "If the user does the right thing, will the user know that they did the right thing and is making progress toward the goal?" again noting whether the wireframe flow met the users expectations. The evaluators provided their findings as a PDF to the Grade Your Melody UX team for review.
+
+## Findings
+Our several cognitive walkthroughs revealed the uncertainty users felt walking through the wireframes. More specifically, how to start tasks, what actions to take, and whether they were making progress.
+* Users were unsure how to start tasks or where to click on initial screens
