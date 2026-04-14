@@ -1,31 +1,34 @@
-<img width="1083" height="768" alt="Landing Page" src="https://github.com/user-attachments/assets/67aa7967-0962-47c0-8770-b26f921b0dae" />
 
-<img width="1083" height="768" alt="Sign-up Page" src="https://github.com/user-attachments/assets/f0a04a15-4acc-4318-bfa9-5846a01e7db9" />
+# Wireframes
+Grade Your Melody will open with a signup and login page for new users, or open to the home page if the user is already logged in.
+<img width="1083" height="768" alt="01_login" src="https://github.com/user-attachments/assets/7e9b5236-c705-4f7e-b7dd-7eae9684298c" />
+<img width="1083" height="768" alt="02_signup" src="https://github.com/user-attachments/assets/4495b739-8150-46e2-b1af-7b246cb3c80a" />
 
-<img width="1083" height="768" alt="Home Page" src="https://github.com/user-attachments/assets/fcf81631-7239-4201-8e7b-b8b1a4648ea8" />
+## Home Page
+Here at the home page users can access all of the main features of Grade Your Melody, allowing users to work on projects and watch lessons tailored to their needs.
+<img width="1083" height="768" alt="03_home" src="https://github.com/user-attachments/assets/e1b1f2d1-0905-4ffc-b043-764609ba5023" />
+<img width="1083" height="768" alt="04_newproject" src="https://github.com/user-attachments/assets/af59446b-3fd3-4d68-b24b-6327087ad25f" />
+<img width="1083" height="768" alt="05_openproject" src="https://github.com/user-attachments/assets/cc865abc-ec24-4d05-b2b3-51905a187efa" />
+<img width="1083" height="768" alt="06_openpractice" src="https://github.com/user-attachments/assets/cfc6842b-e1b1-418d-b948-61bcbc251128" />
+<img width="1083" height="768" alt="07_accountsettings" src="https://github.com/user-attachments/assets/d96a7ae5-f532-4f7b-93ea-04deff0695d3" />
+> The popups below appear over the account settings page.
+<img width="226" height="179" alt="08_uploadphoto" src="https://github.com/user-attachments/assets/52b5e250-2f06-44f7-a39e-b9810bbb8be4" />
+<img width="226" height="179" alt="09_changepwd" src="https://github.com/user-attachments/assets/b9a8e18f-258e-4101-8ce5-ce29c765166c" />
+<img width="226" height="179" alt="10_deleteaccnt" src="https://github.com/user-attachments/assets/4f591da2-e078-4016-bee9-b678ea6877be" />
+> This dropdown allows the user to navigate between pages.
+<img width="182" height="104" alt="11_dropdown" src="https://github.com/user-attachments/assets/7cacc097-0e87-444a-a43e-5a0a26c56173" />
 
-<img width="1083" height="768" alt="Home Page - New Project" src="https://github.com/user-attachments/assets/5aaa1889-356b-40b5-9b3e-e41861b85ad7" />
+## Melody Editor
+The Melody Editor is where the user composes music, and receives their grade. Here the toolbar at the bottom allows users to edit the staff, with some "locked" tools that become accessible as the user progresses through lessons. 
+<img width="1083" height="768" alt="12_melodyeditor" src="https://github.com/user-attachments/assets/99c5aa1f-d755-4013-9ee9-f0191deeeb6f" />
+<img width="1083" height="768" alt="13_grade" src="https://github.com/user-attachments/assets/76715da2-4ab0-4fac-8ea3-33266503fa9e" />
+<img width="1083" height="768" alt="14_breakdown" src="https://github.com/user-attachments/assets/05951085-f8ce-4422-b25f-0d98d6c26c71" />
 
-<img width="1083" height="768" alt="Home Page - Open Project" src="https://github.com/user-attachments/assets/3b08a889-534f-492d-bbab-9d2aeef77af8" />
+## Lesson View 
+Grade Your Melody focuses on tying lessons to users goals and feedback on compositions. Here users can watch lessons and progress through courses.
+<img width="1083" height="768" alt="15_lesson" src="https://github.com/user-attachments/assets/15dd728d-b6ef-4f7b-8bbe-23d0d0a683e5" />
 
-<img width="1083" height="768" alt="Melody Editor" src="https://github.com/user-attachments/assets/de066628-298f-48b3-8d96-24c64ede5607" />
-
-<img width="1083" height="768" alt="Grade Pop-Up" src="https://github.com/user-attachments/assets/9209597c-8d2e-411f-8047-7a3070e13bbb" />
-
-<img width="1083" height="768" alt="Melody Breakdown" src="https://github.com/user-attachments/assets/712127a5-59ff-4218-93f4-b430c4a2970d" />
-
-<img width="1083" height="768" alt="Melody View" src="https://github.com/user-attachments/assets/b12d2c56-77cf-4324-b1ab-4ec7bd1114c7" />
-
-Melody View lists all the melodies you have in greater detail than the Open Project screen. From this page you can access your edit, rename, or delete your melodies as well as create new ones. This page links to two different views: Quick Start and Advanced Start. Quick Start is identical to a new blank Melody Editor view, but Advanced Start links to a more advanced set up for your melody.
-
-<img width="1083" height="768" alt="New Melody_ Quick Start" src="https://github.com/user-attachments/assets/52846757-0a96-4f84-bdf9-0801e8fc3340" />
-
-^ Quick Start
-
-<img width="1083" height="768" alt="New Melody_ Advanced Start" src="https://github.com/user-attachments/assets/c49a57b5-22a7-4387-841d-21316ddb1a97" />
-
-^ Advanced Start
-
-<img width="182" height="104" alt="Drop down options" src="https://github.com/user-attachments/assets/930c0e9a-59de-4080-90fa-0bcdc36ee98f" />
-
-^ This little popup connects to the Tools drop down list in the app bar on each page, it allows the user to navigate to different tools.
+## Project Options
+Here the user can take a more in depth look at saved projects and create new projects with advanced features.
+<img width="1083" height="768" alt="16_melodyview" src="https://github.com/user-attachments/assets/76fb8cb9-95f5-4c30-8876-d3f12bd2da68" />
+<img width="1083" height="768" alt="17_newmelody" src="https://github.com/user-attachments/assets/adef7ddd-a154-46e9-afa2-19c48a169f86" />
