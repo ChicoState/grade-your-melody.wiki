@@ -10,3 +10,9 @@ Our several cognitive walkthroughs revealed the uncertainty users felt walking t
 * Uncertainty around how to start tasks or what to click on initial/home screens
 * Missing core features like note duration selection
 * Limited feedback made it difficult for users to know if they were making progress
+
+## Conclusion
+Based on the feedback gathered from the cognitive walkthroughs, the Grade Your Melody UX team updated wireframes to address any uncertainties evaluators encountered in our UX. Changes included adding clearer entry points on the home screen to reduce ambiguity around starting tasks. The home page now acts as a hub, allowing users to select through options before making a choice, showing all information needed before starting a task. Additionally, a larger focus on direct feedback has been implemented, with plans to further develop these features in future sprints. Users will receive immediate feedback on melodies, with an interactive presentation to guide users through the next steps in compositions. These updates and the updates planned for future sprints aim to create a more engaging experience, with a focus on ease of use for new users. 
+
+## Caveats 
+The cognitive walkthroughs were conducted by UX students rather than professional evaluators, which may have affected the consistency of the feedback received. Additionally, the wireframes used during the walkthroughs were still in early development and lacked many features and transitional flows. Evaluators worked with an incomplete version of the user experience. These limitations should be kept in mind when interpreting findings, as a more complete wireframe set reviewed by experienced evaluators may yield additional insights. 
