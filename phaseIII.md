@@ -20,7 +20,7 @@ _The main deliverable for this phase will be a protocol for the usability test. 
 - Time taken on task (mean & standard deviation)
 - Ratings ([1-5] ease of use, satisfaction)
 - Comments (Identify common themes)
-- User behaviors
+- User behaviors (Identify patterns & devinancies from them)
 
 ### Conclusions
 * _The interpretation of your findings, including both (A) recommended changes to improve the user experience and (B) aspects of the design that are affirmed to remain as-is_
