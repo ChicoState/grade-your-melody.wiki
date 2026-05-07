@@ -26,6 +26,7 @@ _The main deliverable for this phase will be a protocol for the usability test. 
 _The interpretation of your findings:_
 - _Recommended changes to improve the user experience_
 - _Aspects of the design that are affirmed to remain as-is_
+- _"What's next?"_
 
 ### Caveats
 * _A description of limitations to your study or stipulations to the conclusions you made_
