@@ -1,6 +1,9 @@
 _The main deliverable for this phase will be a protocol for the usability test. It should include the script and instructions that the moderator will follow as well as fields for data collection. Once you have finalized it, save your protocol in PDF format and added to your portfolio for phase 3. Similarly to the previous phases, you should create a dedicated section for this deliverable called Phase III: Usability Evaluation._
 
 ### Methods
+1. **Prototype**
+2. **(n=b)**
+3. **Protocol**
 * _An explanation of your overall approach to the study (e.g. formative vs summative, think-aloud, etc.)_
 * _An explanation of each task and each question in your protocol to describe what you hope to discover from it (i.e. which component of UX does it reveal?)_
 * _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
