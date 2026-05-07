@@ -6,8 +6,8 @@ _The main deliverable for this phase will be a protocol for the usability test. 
 * _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
 
 ### Findings
-* _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns _
-* _A link to the spreadsheet (with no personally-identifying information) for data collection, with rows filled out representing the data _collected
+* _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
+* _A link to the spreadsheet (with no personally-identifying information) for data collection, with rows filled out representing the data collected_
 
 ### Conclusions
 * _The interpretation of your findings, including both (A) recommended changes to improve the user experience and (B) aspects of the design that are affirmed to remain as-is_
