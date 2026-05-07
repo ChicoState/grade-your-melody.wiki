@@ -19,7 +19,7 @@ _The main deliverable for this phase will be a protocol for the usability test. 
 - Task success (% of users completed, group by TASK)
 - Time taken on task (mean & standard deviation)
 - Ratings ([1-5] ease of use, satisfaction)
-- Comments
+- Comments (Think-aloud, questions)
 - User behaviors
 
 ### Conclusions
