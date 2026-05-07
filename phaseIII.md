@@ -1,7 +1,7 @@
 # Phase III: Usability Evaluation
 
 ## Introduction
-The main focus of this phase was designing a prototype of the application based on our Figma wireframes and corresponding protocol to lead participants through usability tests. It should include the script and instructions that the moderator will follow as well as fields for data collection. Once you have finalized it, save your protocol in PDF format and added to your portfolio for phase 3. Similarly to the previous phases, you should create a dedicated section for this deliverable called Phase III: Usability Evaluation.
+The main focus of this phase was designing a prototype of the application based on our Figma wireframes and corresponding protocol to lead participants through usability tests. **[Write more...]**
 
 ## Methods
 1. **Prototype**
