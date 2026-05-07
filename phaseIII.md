@@ -14,12 +14,12 @@ _The main deliverable for this phase will be a protocol for the usability test. 
 * _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
 
 ### Findings
-* _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
-* _A link to the spreadsheet (with no personally-identifying information) for data collection, with rows filled out representing the data collected_
+- _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
+- _A link to the spreadsheet (with no personally-identifying information) for data collection, with rows filled out representing the data collected_
 - Task success (% of users completed, group by TASK)
 - Time taken on task (mean & standard deviation)
 - Ratings ([1-5] ease of use, satisfaction)
-- Comments (Think-aloud, questions)
+- Comments (Identify common themes)
 - User behaviors
 
 ### Conclusions
