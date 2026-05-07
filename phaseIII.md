@@ -4,12 +4,12 @@
 The main focus of this phase was designing a prototype of the application based on our Figma wireframes and corresponding protocol to lead participants through usability tests. **[Write more...]**
 
 ## Methods
-1. **Prototype**
-2. **(n=b)**
-3. **Protocol**
-* _An explanation of your overall approach to the study (e.g. formative vs summative, think-aloud, etc.)_
-* _An explanation of each task and each question in your protocol to describe what you hope to discover from it (i.e. which component of UX does it reveal?)_
-* _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
+1. **[!!!Prototype!!!]**
+2. **[!!!(n=b)!!!]**
+3. **[!!!Protocol!!!]**
+- _An explanation of your overall approach to the study (e.g. formative vs summative, think-aloud, etc.)_
+- _An explanation of each task and each question in your protocol to describe what you hope to discover from it (i.e. which component of UX does it reveal?)_
+- _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
 
 ## Findings
 - _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
@@ -27,4 +27,5 @@ _The interpretation of your findings:_
 - _"What's next?"_
 
 ## Caveats
-* _A description of limitations to your study or stipulations to the conclusions you made_
+- Could've missed comments due to not recording the user tests
+- _A description of limitations to your study or stipulations to the conclusions you made_
