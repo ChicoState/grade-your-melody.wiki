@@ -1,7 +1,7 @@
 # Phase III: Usability Evaluation
 
 ## Introduction
-The main focus of this phase was designing a prototype of the application based on our Figma wireframes and corresponding protocol to lead participants through user tests. The data we collected from conducting our user tests will help improve Grade Your Melody.
+The main focus of this phase was designing a prototype of the application based on our Figma wireframes and corresponding protocol to lead participants through user tests. We collected the data from users anonymously, using pseudonyms to protect their privacy. The data we collected from conducting the user tests will help improve Grade Your Melody.
 
 ## Methods
 1. **[!!!Prototype!!!]**
