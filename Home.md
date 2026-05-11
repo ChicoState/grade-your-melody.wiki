@@ -14,7 +14,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](wireframes/)
-* [Prototype](#) - Coming Soon
+* [Prototype](https://www.figma.com/proto/XFx7kOa631F7zBSmvgTWEg/Wireframes?node-id=1050-99&p=f&t=1q9dbAxoS2niDdzn-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1050%3A99)
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
