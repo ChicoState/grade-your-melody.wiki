@@ -4,7 +4,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 
 ## UX Team Members
 
-* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation. Participated in cognitive walkthroughs and analyzed informal feedback.
+* **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation. Participated in cognitive walkthroughs and analyzed informal feedback. Contributed to the creation of the prototype and performed usability tests.
 * **[Alexander Leonard](https://github.com/ChicoState/ux-big-al188)** - Created sketches, performed competitive analysis, and heuristic evaluation. Created wireframes, and performed cognitive walkthroughs.
 * **[Andrew Ruvinsky](https://chicostate.github.io/ux-andrewruvinsky/)** - !!!List of Person C's primary contributions!!!
 * **[Nicholas Panaccione](https://chicostate.github.io/ux-nickpanaccione)** - Created sketches, performed competitive analysis, and heuristic evaluation. Participated in cognitive walkthroughs. Designed wireframes for Home Page(s), Melody Editor and Lesson View.
@@ -59,8 +59,7 @@ For the final phase of development our focus was directed at creating a prototyp
 The Usability tests provided us critical feedback on the flaws on our app and highlighted areas for improvement:
 - Demographic Information:
   - Many users have experience with music and music programs
-  - Few users report feeling confident in their ability to write music following staff notation
-  - 
+  - **None** of our users report feeling confident in their ability to write music following staff notation
 - Task Navigation
   - Users got lost but were always able to reorient themselves
   - **Users will explore the app on their own accord**
@@ -69,6 +68,10 @@ The Usability tests provided us critical feedback on the flaws on our app and hi
   - Popups are useful for facilitating user feedback 
   - Users experienced confusion regarding the melody editor and creating melodies
   - Melody view is redundant and misleads users
+  - Practice tool needs to be more independent from the lessons tool
+- Positive Feedback
+  - Account page and system are effective as is
+  - Navigation system was effective
 
 [Full phase III report](phaseIII/)
 
