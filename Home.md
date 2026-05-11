@@ -55,7 +55,20 @@ For this phase of development we focused on designing wireframes and informing o
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+For the final phase of development our focus was directed at creating a prototype and performing usability tests.
+The Usability tests provided us critical feedback on the flaws on our app and highlighted areas for improvement:
+- Demographic Information:
+  - Many users have experience with music and music programs
+  - Few users report feeling confident in their ability to write music following staff notation
+  - 
+- Task Navigation
+  - Users got lost but were always able to reorient themselves
+  - **Users will explore the app on their own accord**
+- Task Completion
+  - **Users need feedback when they perform an action**  
+  - Popups are useful for facilitating user feedback 
+  - Users experienced confusion regarding the melody editor and creating melodies
+  - Melody view is redundant and misleads users
 
 [Full phase III report](phaseIII/)
 
