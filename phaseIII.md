@@ -32,7 +32,7 @@ The main focus of this phase was designing a prototype of the application based 
 - Pop-up that displays when submitting a melody for grading
 - Account page: intuitive design makes it easy for users to make changes to their accounge (change password, upload new profile picture, etc.)
 ### What's next?
-...
+Conducting several users tests for Grade Your Melody showed us what users liked about the application and also illuminated areas of the application that could be improved. Moving forward, the app could implement a more intuitive navigation system and improve components within the melody editor, adding a variety of tools that allow users to fully musically express themselves.
 
 ## Caveats
 - Could've missed comments due to not recording the user tests
