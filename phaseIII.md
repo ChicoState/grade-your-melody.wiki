@@ -21,10 +21,12 @@ The main focus of this phase was designing a prototype of the application based 
 - User behaviors (Identify patterns & devinancies from them)
 
 ## Conclusions
-_The interpretation of your findings:_
-- _Recommended changes to improve the user experience_
-- _Aspects of the design that are affirmed to remain as-is_
-- _"What's next?"_
+### Changes to improve the user experience:
+- ...
+### Features users enjoyed:
+- Simple and intuitive home page allowed users to easily navigate the app
+### What's next?
+- ...
 
 ## Caveats
 - Could've missed comments due to not recording the user tests
