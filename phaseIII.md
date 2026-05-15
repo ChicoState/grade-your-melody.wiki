@@ -39,4 +39,5 @@ Conducting several users tests for Grade Your Melody showed us what users liked 
 
 ## Caveats
 - Could've missed comments due to not recording the user tests
-- _A description of limitations to your study or stipulations to the conclusions you made_
+- Advanced functionality of the prototype not available (staff interaction was minimal, no videos for the lessons page)
+- Our usability team consists of amateur students with no experience in running usability tests
