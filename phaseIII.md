@@ -15,13 +15,45 @@ For all tasks, once the user believed they had completed the task, their results
 - Task 5 put users in a scenario where they need to update their password and decide to personalize their account. We hoped to stress test our account management tools and identify personalization options that we may have overlooked.
 
 ## Findings
-- _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
-- _A link to the spreadsheet (with no personally-identifying information) for data collection, with rows filled out representing the data collected_
-- Task success (% of users completed, group by TASK)
-- Time taken on task (mean & standard deviation)
-- Ratings ([1-5] ease of use, satisfaction)
-- Comments (Identify common themes)
-- User behaviors (Identify patterns & devinancies from them)
+Our usability tests (n=6) revealed strong areas of the application and opportunities for improvement. Below is a summary of our quantitative and qualitative data, broken down by task.
+
+**[[User Test Data](https://docs.google.com/spreadsheets/d/1o_Ux-nLjxqrkgogScvznoHjhW9BAAkXuBft3--iD_0s/edit?usp=sharing)**
+
+#### Task Success Rate
+
+| Task   | Description                                         | Completion Rate |
+| ------ | --------------------------------------------------- | --------------- |
+| Task 1 | Learn a concept and practice                        | 100% (6/6)      |
+| Task 2 | Navigate to project to apply learning               | 66.7% (4/6)     |
+| Task 3 | Create a melody, have it graded and save the melody | 83.3% (5/6)     |
+| Task 4 | Find, edit, and re-save a melody                    | 100% (6/6)      |
+| Task 5 | Update password and personalize account             | 66.7% (4/6)     |
+
+#### Ease of Use & Satisfaction Ratings (1–5 scale)
+
+| Task   | Ease of Use (Mean, SD) | Satisfaction (Mean, SD) |
+| ------ | ---------------------- | ----------------------- |
+| Task 1 | 4.83, 0.41             | 4.17, 0.90              |
+| Task 2 | 3.83, 1.60             | 4.00, 1.55              |
+| Task 3 | 3.83, 1.17             | 4.33 ± 0.52             |
+| Task 4 | 5.00 ± 0.00            | 5.00 ± 0.00             |
+| Task 5 | 4.83 ± 0.41            | 4.83 ± 0.41             |
+
+Tasks 1, 4, and 5 performed well across the board. Both scoring high completion rates and strong ease-of-use and satisfaction scores. Tasks 2 and 3 were the weakest areas, with the highest variance in ratings and the lowest completion rates. Task 2 had the widest spread of ease-of-use scores (SD = 1.47), showing uncertainty and that the experience of navigating from lessons to actually practicing learned concepts was inconsistent across participants.
+
+#### Common Themes in Comments
+
+Lessons vs. Practice confusion (Tasks 1 & 2): Multiple participants (p01, p02, p04) expressed confusion about the distinction between the Lessons and Practice sections. p02 navigated to the same page for both and was unsure how to "practice" concepts. p04 stated that Lessons and Practice should be combined into one section.
+
+Melody editor needs clearer feedback (Task 3): Participants struggled with the melody creation and save flow. p01 wanted visual feedback highlighting the currently selected tool (comparing it to Photoshop's tool indicators). p04 expected drag-and-drop interaction with the staff tools. p05 found the save melody process confusing and noted a lack of feedback to user input. p06 placed notes but did not submit or grade, suggesting the save/submit flow was not intuitive.
+
+Account management was intuitive (Tasks 4 & 5): Task 4 was the strongest performer, with perfect scores across all participants. Users described the account page as "intuitive," "simple," and "similar to other apps/websites" (p02, p03, p05). The layout of the account management tools aligned with users' existing mental models.
+
+#### User Behavior Patterns & Deviances
+
+Common patterns: Most participants started tasks at the home page, navigating to the pages outlined on the left side of the screen. This was consistent across tasks, where every task tested was easily accessible directly from the home screen. 
+
+Deviancies: Some users found questions confusing and found themselves unsure of the goal. This was a large issue in Task 2, where users were intended to create and "practice" a melody, but assumed the practice menu was the correct goal.
 
 ## Conclusions
 ### Changes to improve the user experience
