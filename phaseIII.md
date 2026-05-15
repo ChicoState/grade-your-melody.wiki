@@ -17,7 +17,7 @@ For all tasks, once the user believed they had completed the task, their results
 ## Findings
 Our usability tests (n=6) revealed strong areas of the application and opportunities for improvement. Below is a summary of our quantitative and qualitative data, broken down by task.
 
-**[[User Test Data](https://docs.google.com/spreadsheets/d/1o_Ux-nLjxqrkgogScvznoHjhW9BAAkXuBft3--iD_0s/edit?usp=sharing)**
+**[User Test Data](https://docs.google.com/spreadsheets/d/1o_Ux-nLjxqrkgogScvznoHjhW9BAAkXuBft3--iD_0s/edit?usp=sharing)**
 
 #### Task Success Rate
 
