@@ -10,14 +10,9 @@ The team performed summative tests on users(n=5) to gauge their unassisted inter
 For all tasks, once the user believed they had completed the task, their results were noted(YES/NO) and they were asked to rate the difficulty of completing the task from 1-5 (1 is Very Difficult and 5 is Very Easy) as well as provide an explanation of why they felt that way. Similarly, they were asked to rate their satisfaction with completing the task from 1-5 (1 is Very Dissatisfied and 5 is Very Satisfied) as well as provide an explanation of why they felt that way. We also took notes throughout the entire process.
 - Task 1 prompted users to learn about a concept and get some practice with it. Users were left at the entry point of the application to accomplish this. This was our introductory task, and was open ended enough for users to treat it as a highly exploratory task. The goal was to see if users expectations for the learning and practicing pipeline were met, or if there were areas to improve either the app flow or presentation of information to the user.
 - Task 2 put users in a scenario right where task 1 left off. Users had just completed a lesson and want to start applying what they learned. This is to test the navigation flow from the lesson to interactive tools within the app. It was left open ended to see where users would end up if their goal was to apply something they just learned. 
-- Task 3 prompted users to create a melody and save it in the app. This task was left open ended to test the melody creation tools and identify features users felt they needed to complete the melody in their head. 
+- Task 3 prompted users to create a melody and save it in the app. This task was more directed to test the melody creation tools and identify features users felt they needed to complete the melody in their head as well as the save feature. 
 - Task 4 asks users to find their previously saved melody, make some changes, and save it as a new melody. This allowed us to test the save feature of the application as well as the melody editor.
 - Task 5 put users in a scenario where they need to update their password and decide to personalize their account. We hoped to stress test our account management tools and identify personalization options that we may have overlooked.
-
-3. **[!!!Protocol!!!]**
-- _An explanation of your overall approach to the study (e.g. formative vs summative, think-aloud, etc.)_
-- _An explanation of each task and each question in your protocol to describe what you hope to discover from it (i.e. which component of UX does it reveal?)_
-- _Details of how many participants there were (n=?) and other necessary details to replicate the study, such as the prototype(s) and other stimuli used._
 
 ## Findings
 - _A summary of your data (including overall trends in qualitative and quantitative data) with breakdowns_
