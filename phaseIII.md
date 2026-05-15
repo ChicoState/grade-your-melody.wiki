@@ -22,10 +22,15 @@ The main focus of this phase was designing a prototype of the application based 
 
 ## Conclusions
 ### Changes to improve the user experience
-- In melody editor: Visual feedback highlighting the currently selected tool
--- Confusion around if there were multiple tools in the melody editor e.g. Photoshop
+- In melody editor: Visual feedback highlighting the currently selected tool -- Confusion around if there were multiple tools in the melody editor e.g. Photoshop
+- Explicit save function after composing melody, or save indicator
+- Combined section for lessons & practice -- practice should be readily available from lessons
+- Clicking on the melody title or surrounding box in "Open Project" should open melody in editor
+- Add more features in melody editor
 ### Features users enjoyed
 - Simple and intuitive home page allowed users to easily navigate the app
+- Pop-up that displays when submitting a melody for grading
+- Account page: intuitive design makes it easy for users to make changes to their accounge (change password, upload new profile picture, etc.)
 ### What's next?
 ...
 
