@@ -21,12 +21,13 @@ The main focus of this phase was designing a prototype of the application based 
 - User behaviors (Identify patterns & devinancies from them)
 
 ## Conclusions
-### Changes to improve the user experience:
-- ...
-### Features users enjoyed:
+### Changes to improve the user experience
+- In melody editor: Visual feedback highlighting the currently selected tool
+-- Confusion around if there were multiple tools in the melody editor e.g. Photoshop
+### Features users enjoyed
 - Simple and intuitive home page allowed users to easily navigate the app
 ### What's next?
-- ...
+...
 
 ## Caveats
 - Could've missed comments due to not recording the user tests
