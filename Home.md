@@ -6,7 +6,7 @@ Grade Your Melody is a music educational website that allows users of all ages t
 
 * **[Connor Duncan](https://github.com/ChicoState/ux-ConnorDuncan444)** - Created sketches, performed competitive analysis, and did heuristic evaluation. Participated in cognitive walkthroughs and analyzed informal feedback. Contributed to the creation of the prototype and performed usability tests.
 * **[Alexander Leonard](https://github.com/ChicoState/ux-big-al188)** - Created sketches, performed competitive analysis, and heuristic evaluation. Created wireframes, and performed cognitive walkthroughs.
-* **[Andrew Ruvinsky](https://chicostate.github.io/ux-andrewruvinsky/)** - !!!List of Person C's primary contributions!!!
+* **[Andrew Ruvinsky](https://chicostate.github.io/ux-andrewruvinsky/)** - Created wireframes and conducted user tests noting valuable data to improve the app.
 * **[Nicholas Panaccione](https://chicostate.github.io/ux-nickpanaccione)** - Created sketches, performed competitive analysis, and heuristic evaluation. Participated in cognitive walkthroughs. Designed wireframes for Home Page(s), Melody Editor and Lesson View.
 
 # User-Centered Design Artifacts
